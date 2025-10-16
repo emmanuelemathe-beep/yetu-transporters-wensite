@@ -1,0 +1,172 @@
+/* === GLOBAL STYLES === */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  color: #222;
+  background-color: #fff;
+}
+
+h1, h2, h3 {
+  color: #111;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.btn {
+  padding: 0.8rem 1.6rem;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn.primary {
+  background-color: red;
+  color: #fff;
+}
+
+.btn.secondary {
+  background-color: #004aad;
+  color: #fff;
+}
+
+section {
+  padding: 60px 10%;
+}
+
+/* === HEADER === */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  color: white;
+  padding: 15px 10%;
+}
+
+.logo img {
+  height: 50px;
+  margin-right: 10px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav a {
+  color: white;
+  font-weight: 600;
+}
+
+.nav a.active, .nav a:hover {
+  color: red;
+}
+
+/* === HERO SECTION === */
+.hero {
+  background: url('../images/hero-bg.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 120px 10%;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* === LEADERSHIP SECTION === */
+.leadership {
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.leaders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.leader-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  width: 220px;
+  padding: 20px;
+}
+
+.leader-card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* === SERVICES SECTION === */
+.services .service-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background-color: #fefefe;
+  border-left: 5px solid red;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* === PROJECTS SECTION === */
+.projects .project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: #111;
+  color: white;
+  padding: 50px 10%;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-content h3 {
+  color: red;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+}
